@@ -100,3 +100,7 @@ Puntos:
 - (739, 170)
 
 Este es un agujero dentro del polígono 4 y no debe ser pintado.
+
+## Resultado
+
+![Polígono 1](output.png)
