@@ -233,6 +233,7 @@ fn main() {
         (193, 383),
     ];
     let poly2 = vec![(321, 335), (288, 286), (339, 251), (374, 302)];
+    let poly3 = vec![(377, 249), (411, 197), (436, 249)];
 
     let polygons: Vec<Polygon> = vec![
         Polygon {
@@ -245,6 +246,12 @@ fn main() {
             fill_contours: vec![poly2.clone()],
             outline_contours: vec![poly2],
             fill: [0, 0, 255],
+            line: OUTLINE,
+        },
+        Polygon {
+            fill_contours: vec![poly3.clone()],
+            outline_contours: vec![poly3],
+            fill: [255, 0, 0],
             line: OUTLINE,
         },
     ];
