@@ -220,7 +220,14 @@ fn main() {
     let width: i32 = 800;
     let height: i32 = 500;
 
-    let polygons: Vec<Polygon> = vec![];
+    let poly2 = vec![(321, 335), (288, 286), (339, 251), (374, 302)];
+
+    let polygons: Vec<Polygon> = vec![Polygon {
+        fill_contours: vec![poly2.clone()],
+        outline_contours: vec![poly2],
+        fill: [0, 0, 255],
+        line: OUTLINE,
+    }];
 
     let grid = render(width, height, &polygons);
     show(width, height, &grid);
