@@ -232,13 +232,22 @@ fn main() {
         (205, 410),
         (193, 383),
     ];
+    let poly2 = vec![(321, 335), (288, 286), (339, 251), (374, 302)];
 
-    let polygons: Vec<Polygon> = vec![Polygon {
-        fill_contours: vec![poly1.clone()],
-        outline_contours: vec![poly1],
-        fill: [255, 255, 0],
-        line: OUTLINE,
-    }];
+    let polygons: Vec<Polygon> = vec![
+        Polygon {
+            fill_contours: vec![poly1.clone()],
+            outline_contours: vec![poly1],
+            fill: [255, 255, 0],
+            line: OUTLINE,
+        },
+        Polygon {
+            fill_contours: vec![poly2.clone()],
+            outline_contours: vec![poly2],
+            fill: [0, 0, 255],
+            line: OUTLINE,
+        },
+    ];
 
     let grid = render(width, height, &polygons);
     show(width, height, &grid);

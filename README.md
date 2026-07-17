@@ -101,6 +101,8 @@ Puntos:
 
 Este es un agujero dentro del polígono 4 y no debe ser pintado.
 
-## Resultado
+## Imagen final
 
-![Polígono 1](output.png)
+En `main` se acumulan los cuatro merges, así que la imagen tiene todos los polígonos.
+
+![Output final](output.png)
